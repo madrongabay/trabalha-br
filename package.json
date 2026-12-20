@@ -1,0 +1,16 @@
+{
+  "name": "trabalha-br",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MVP local mobile-first de direitos e planejamento do trabalho brasileiro.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js",
+    "check": "node --check server.js && node --check public/app.js && node --check public/calculations.js && node --check public/content.js",
+    "test:ui": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.0"
+  }
+}
